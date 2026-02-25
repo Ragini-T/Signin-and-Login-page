@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup form</title>
+    <link rel="stylesheet" href="./signup.css">
+</head>
+<body>
+     <div class="form-box">
+    <h2> SIGNUP</h2><br>
+    
+    <form action="login.html" method="post" onsubmit="return validateForm()"><!-- directly goes to login pg-->
+        <div class="form-row">
+        <label>Name: </label>
+        <input type="text"  id="name"  placeholder="Enter Full Name" required>
+        </div>
+        
+        <div class="form-row">
+        <label>Email: </label>
+        <input type="email" id="email" placeholder="Enter Email" required>
+        </div>
+      
+        <div class="form-row">
+        <label>Mobile: </label>
+        <input type="tel" id="mobile"     placeholder="Enter Mobile Number" required>
+        </div>
+        
+        <div class="form-row">
+        <label> dob: </label>
+        <input type="date" id="date"       placeholder="Enter DOB" required>
+        </div>
+       
+        <div class="form-row">
+        <label>Password: </label>
+        <input type="password"  id="pass"  placeholder="Enter Password" required>
+        </div>
+        
+        <div class="form-row">
+        <label>Confirm Password:</label>
+        <input type="password" id="conpass"   placeholder="Confirm Password" required>
+        </div>
+         
+        <button type="submit">Signup</button> 
+        </form>
+        <p> Already have an account LOGIN</p>
+        <a href="./login.html">LOGIN</a>
+        </div>
+        <script src="./signup.js"></script>
+</body>
+</html>
